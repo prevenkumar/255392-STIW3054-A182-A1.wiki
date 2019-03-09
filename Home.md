@@ -5,10 +5,10 @@ Welcome to the 255392-STIW3054-A182-A1 wiki!
 ![output2](https://user-images.githubusercontent.com/43874246/54066721-fde5a700-426f-11e9-8977-fba9c80d664d.PNG)
 ![output3](https://user-images.githubusercontent.com/43874246/54066725-35545380-4270-11e9-975e-942297b1ecb8.PNG)
 
-### Class Diagram
+### Class Diagram:
 ![classDiagram](https://user-images.githubusercontent.com/43874246/54066732-4f8e3180-4270-11e9-90c1-0d1a3ea2035d.PNG)
 
-### Reference
+### Reference:
 https://www.codeproject.com/Articles/701642/Software-Estimation-by-example
 
 https://www.objectaid.com/install-objectaid.
