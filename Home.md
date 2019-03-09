@@ -17,4 +17,8 @@ http://metrics2.sourceforge.net/
 
 https://www.youtube.com/watch?v=b3Me920vtPU
 
+https://ardalis.com/add-images-easily-to-github
+
 Estimating Software Based on Use Case points [Edward R Carroll]
+
+### Video Presentation link 
