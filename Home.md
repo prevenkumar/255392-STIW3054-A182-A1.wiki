@@ -21,4 +21,4 @@ https://ardalis.com/add-images-easily-to-github
 
 Estimating Software Based on Use Case points [Edward R Carroll]
 
-### Video Presentation link 
+### Video Presentation link : https://youtu.be/jje_v7Dl08Q
